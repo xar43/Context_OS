@@ -447,7 +447,7 @@ class _IntroIdentityPage extends StatelessWidget {
           for (final group in _skillGroups) _SkillGroupBox(group: group),
           const SizedBox(height: 6),
           const Text(
-            'Tanakpur, Uttarakhand  ·  github.com/xar43  ·  abhishek1.cs27@iilm.edu',
+            'Tanakpur, Uttarakhand · github.com/xar43 · linkedin.com/in/abhishek-231065266',
             style: TextStyle(
               color: Color(0xFF7A7A7A),
               fontSize: 11,

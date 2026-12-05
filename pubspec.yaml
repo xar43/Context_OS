@@ -1,5 +1,5 @@
 name: context_os
-description: "A new Flutter project."
+description: "ContextOS — Context-Adaptive Mobile Computing Runtime, 24/7 Background Safety Guard, 3-Gauge Home Widget & Dual-Channel SOS."
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
